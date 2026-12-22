@@ -24,21 +24,6 @@ Computer Engineering student at the **European University of Lefke** (Class of 2
 
 ---
 
-## ⚙️ How I Build Systems
-
-From a camera or sensor at the edge, all the way to a dashboard people actually use:
-
-```mermaid
-flowchart LR
-    A["📷 Camera / Sensors<br/>ESP32-S3 · Webcam"] --> B["👁️ Computer Vision<br/>MediaPipe · OpenCV"]
-    B --> C["🧠 ML Inference<br/>ONNX Runtime · PyTorch"]
-    C --> D["⚡ APIs<br/>FastAPI · Next.js"]
-    D --> E["🗄️ Data<br/>PostgreSQL · pgvector"]
-    E --> F["📊 Dashboards & Actions<br/>React · Relay / Alerts"]
-```
-
----
-
 ## 🚗 Featured: DriveGuard
 
 **Personalized real-time AI driver drowsiness detection and early warning system.** This is my graduation research project.
@@ -117,6 +102,8 @@ Privacy-first anonymous feedback platform that stores no sender IPs or device da
   <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=michaelumoize-lab&theme=github_dark&utcOffset=2" alt="Productive time" />
 </p>
 
+<!-- Hidden until GitHub Actions is unlocked on this account. To restore, delete this comment's opening and closing lines.
+
 ---
 
 ## 🐍 Contribution Graph
@@ -131,6 +118,7 @@ Privacy-first anonymous feedback platform that stores no sender IPs or device da
 
 ## 📜 Recent Activity
 
+End of hidden block -->
 <!--START_SECTION:activity-->
 <!--END_SECTION:activity-->
 
