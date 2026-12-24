@@ -45,28 +45,28 @@ Most drowsiness detectors compare eye openness against one fixed threshold for e
 
 ## 🛠️ Other Projects
 
-**🛡️ [IntelliGuard](https://github.com/michaelumoize-lab/IntelliGuard)**: AI / Computer Vision / IoT
-Edge-to-cloud biometric access control that fails closed. ArcFace 512D face embeddings matched with pgvector (HNSW), photo and screen-replay spoof detection with a dual MiniFASNet ensemble, YOLOv8 tailgating detection, and HMAC-signed ESP32-S3 terminals. 70 automated tests passing; hardware currently being assembled.
+**🛡️ [IntelliGuard](https://github.com/michaelumoize-lab/IntelliGuard)**: AI / Computer Vision / IoT<br />
+Edge-to-cloud biometric access control that fails closed. ArcFace 512D face embeddings matched with pgvector (HNSW), photo and screen-replay spoof detection with a dual MiniFASNet ensemble, YOLOv8 tailgating detection, and HMAC-signed ESP32-S3 terminals. 70 automated tests passing; hardware currently being assembled.<br />
 `Python` `FastAPI` `InsightFace` `ONNX Runtime` `YOLOv8` `pgvector` `Next.js` `ESP32-S3` `C++` · [Live demo](https://intelliguard-ai.vercel.app)
 
-**🩺 [TriageAI](https://github.com/michaelumoize-lab/triage-ai)**: AI / Machine Learning
-Clinical decision support demo that analyzes symptom patterns to suggest likely diagnoses, alternatives, confidence scores, red flags and specialist routing.
+**🩺 [TriageAI](https://github.com/michaelumoize-lab/triage-ai)**: AI / Machine Learning<br />
+Clinical decision support demo that analyzes symptom patterns to suggest likely diagnoses, alternatives, confidence scores, red flags and specialist routing.<br />
 `Python` `FastAPI` `Scikit-learn` `Next.js` · [Live demo](https://triage-ai-ashy.vercel.app)
 
-**📚 [StudySync](https://github.com/michaelumoize-lab/study-sync)**: AI / Full-Stack
-Course-grounded study platform that turns lecture PDFs into an AI tutor with page citations, flashcard decks and practice quizzes.
+**📚 [StudySync](https://github.com/michaelumoize-lab/study-sync)**: AI / Full-Stack<br />
+Course-grounded study platform that turns lecture PDFs into an AI tutor with page citations, flashcard decks and practice quizzes.<br />
 `Next.js` `TypeScript` `FastAPI` `Drizzle ORM` `PostgreSQL` `pgvector` `Google Gemini` · [Live demo](https://www.studysync.website/)
 
-**⌨️ [Sniply](https://github.com/michaelumoize-lab/sniply)**: Full-Stack Web
-Keyboard-first manager for code snippets and commands, with fuzzy search and dual-theme syntax highlighting.
+**⌨️ [Sniply](https://github.com/michaelumoize-lab/sniply)**: Full-Stack Web<br />
+Keyboard-first manager for code snippets and commands, with fuzzy search and dual-theme syntax highlighting.<br />
 `Next.js` `Drizzle ORM` `Neon PostgreSQL` `Fuse.js` `Shiki` · [Live demo](https://sniply-black.vercel.app)
 
-**🔨 [Ustacik](https://ustacik.vercel.app)**: Full-Stack Web (internship team project)
-Marketplace connecting customers with verified craftsmen in Northern Cyprus, with role-based dashboards for customers, craftsmen and admins.
+**🔨 [Ustacik](https://ustacik.vercel.app)**: Full-Stack Web (internship team project)<br />
+Marketplace connecting customers with verified craftsmen in Northern Cyprus, with role-based dashboards for customers, craftsmen and admins.<br />
 `Next.js` `TypeScript` `PostgreSQL` `Prisma` `Tailwind CSS`
 
-**💬 [Whispr](https://github.com/michaelumoize-lab/Whispr)**: Full-Stack Web
-Privacy-first anonymous feedback platform that stores no sender IPs or device data.
+**💬 [Whispr](https://github.com/michaelumoize-lab/Whispr)**: Full-Stack Web<br />
+Privacy-first anonymous feedback platform that stores no sender IPs or device data.<br />
 `Next.js` `MongoDB` `Better Auth` · [Live demo](https://whispr-orcin.vercel.app)
 
 👉 More projects and full case studies are on my **[portfolio](https://michael-umoize.vercel.app)**.
