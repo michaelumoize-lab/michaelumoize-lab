@@ -28,6 +28,10 @@ Computer Engineering student at the **European University of Lefke** (Class of 2
 
 **Personalized real-time AI driver drowsiness detection and early warning system.** This is my graduation research project.
 
+<p align="center">
+  <a href="https://drive-guard-mu.vercel.app"><img src="assets/driveguard-demo.gif" width="720" alt="DriveGuard demo: a yawn raises an Attention alert, looking away from the road raises a Warning, and closed eyes raise a Critical alert" /></a>
+</p>
+
 Most drowsiness detectors compare eye openness against one fixed threshold for everyone, which causes false alarms. DriveGuard first calibrates to each driver across four gaze zones (road, left mirror, right mirror, dashboard). It then warns on microsleep, eye closure, yawning, head nodding and road distraction, and every alert explains the measurement that triggered it.
 
 - **Vision:** MediaPipe 478-point Face Landmarker → EAR, MAR, head yaw / pitch / roll
