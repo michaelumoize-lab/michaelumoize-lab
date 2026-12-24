@@ -102,8 +102,6 @@ Privacy-first anonymous feedback platform that stores no sender IPs or device da
   <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=michaelumoize-lab&theme=github_dark&utcOffset=2" alt="Productive time" />
 </p>
 
-<!-- Hidden until GitHub Actions is unlocked on this account. To restore, delete this comment's opening and closing lines.
-
 ---
 
 ## 🐍 Contribution Graph
@@ -118,7 +116,6 @@ Privacy-first anonymous feedback platform that stores no sender IPs or device da
 
 ## 📜 Recent Activity
 
-End of hidden block -->
 <!--START_SECTION:activity-->
 1. 🎉 Merged PR [#45](https://github.com/michaelumoize-lab/DriveGuard/pull/45) in [michaelumoize-lab/DriveGuard](https://github.com/michaelumoize-lab/DriveGuard)
 2. 💪 Opened PR [#45](https://github.com/michaelumoize-lab/DriveGuard/pull/45) in [michaelumoize-lab/DriveGuard](https://github.com/michaelumoize-lab/DriveGuard)
