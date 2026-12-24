@@ -91,19 +91,6 @@ Privacy-first anonymous feedback platform that stores no sender IPs or device da
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=michaelumoize-lab&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=michaelumoize-lab&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages" />
-</p>
-<p align="center">
-  <img height="170" src="https://streak-stats.demolab.com?user=michaelumoize-lab&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=michaelumoize-lab&theme=github_dark&utcOffset=2" alt="Productive time" />
-</p>
-
----
-
 ## 🐍 Contribution Graph
 
 <picture>
@@ -111,18 +98,6 @@ Privacy-first anonymous feedback platform that stores no sender IPs or device da
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/michaelumoize-lab/michaelumoize-lab/output/github-snake.svg" />
   <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/michaelumoize-lab/michaelumoize-lab/output/github-snake.svg" />
 </picture>
-
----
-
-## 📜 Recent Activity
-
-<!--START_SECTION:activity-->
-1. 🎉 Merged PR [#45](https://github.com/michaelumoize-lab/DriveGuard/pull/45) in [michaelumoize-lab/DriveGuard](https://github.com/michaelumoize-lab/DriveGuard)
-2. 💪 Opened PR [#45](https://github.com/michaelumoize-lab/DriveGuard/pull/45) in [michaelumoize-lab/DriveGuard](https://github.com/michaelumoize-lab/DriveGuard)
-3. 💪 Opened PR [#6](https://github.com/michaelumoize-lab/study-sync/pull/6) in [michaelumoize-lab/study-sync](https://github.com/michaelumoize-lab/study-sync)
-4. 🎉 Merged PR [#44](https://github.com/michaelumoize-lab/DriveGuard/pull/44) in [michaelumoize-lab/DriveGuard](https://github.com/michaelumoize-lab/DriveGuard)
-5. 💪 Opened PR [#44](https://github.com/michaelumoize-lab/DriveGuard/pull/44) in [michaelumoize-lab/DriveGuard](https://github.com/michaelumoize-lab/DriveGuard)
-<!--END_SECTION:activity-->
 
 ---
 
