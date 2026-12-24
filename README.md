@@ -49,13 +49,13 @@ Most drowsiness detectors compare eye openness against one fixed threshold for e
 Edge-to-cloud biometric access control that fails closed. ArcFace 512D face embeddings matched with pgvector (HNSW), photo and screen-replay spoof detection with a dual MiniFASNet ensemble, YOLOv8 tailgating detection, and HMAC-signed ESP32-S3 terminals. 70 automated tests passing; hardware currently being assembled.
 `Python` `FastAPI` `InsightFace` `ONNX Runtime` `YOLOv8` `pgvector` `Next.js` `ESP32-S3` `C++` · [Live demo](https://intelliguard-ai.vercel.app)
 
-**🩺 [TriageAI](https://triage-ai-ashy.vercel.app)**: AI / Machine Learning
+**🩺 [TriageAI](https://github.com/michaelumoize-lab/triage-ai)**: AI / Machine Learning
 Clinical decision support demo that analyzes symptom patterns to suggest likely diagnoses, alternatives, confidence scores, red flags and specialist routing.
-`Python` `FastAPI` `Scikit-learn` `Next.js`
+`Python` `FastAPI` `Scikit-learn` `Next.js` · [Live demo](https://triage-ai-ashy.vercel.app)
 
-**📚 [StudySync](https://www.studysync.website/)**: AI / Full-Stack
+**📚 [StudySync](https://github.com/michaelumoize-lab/study-sync)**: AI / Full-Stack
 Academic workspace with a markdown editor, PDF import, and AI note summaries and flashcard generation.
-`Next.js` `PostgreSQL` `Prisma` `Groq`
+`Next.js` `PostgreSQL` `Prisma` `Groq` · [Live demo](https://www.studysync.website/)
 
 **⌨️ [Sniply](https://github.com/michaelumoize-lab/sniply)**: Full-Stack Web
 Keyboard-first manager for code snippets and commands, with fuzzy search and dual-theme syntax highlighting.
