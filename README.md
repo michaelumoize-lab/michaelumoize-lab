@@ -54,8 +54,8 @@ Clinical decision support demo that analyzes symptom patterns to suggest likely 
 `Python` `FastAPI` `Scikit-learn` `Next.js` · [Live demo](https://triage-ai-ashy.vercel.app)
 
 **📚 [StudySync](https://github.com/michaelumoize-lab/study-sync)**: AI / Full-Stack
-Academic workspace with a markdown editor, PDF import, and AI note summaries and flashcard generation.
-`Next.js` `PostgreSQL` `Prisma` `Groq` · [Live demo](https://www.studysync.website/)
+Course-grounded study platform that turns lecture PDFs into an AI tutor with page citations, flashcard decks and practice quizzes.
+`Next.js` `TypeScript` `FastAPI` `Drizzle ORM` `PostgreSQL` `pgvector` `Google Gemini` · [Live demo](https://www.studysync.website/)
 
 **⌨️ [Sniply](https://github.com/michaelumoize-lab/sniply)**: Full-Stack Web
 Keyboard-first manager for code snippets and commands, with fuzzy search and dual-theme syntax highlighting.
